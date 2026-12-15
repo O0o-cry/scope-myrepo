@@ -71,6 +71,13 @@ This will compute PSNR and SSIM values for the reconstruced image (`./output/img
 
 This code is available for non-commercial research and education purposes only. It is not allowed to be reproduced, exchanged, sold, or used for profit.
 
+## 来源与修改说明
+
+- 原项目：SCOPE (Self-Supervised Coordinate Projection Network for Sparse-View Computed Tomography)
+- 原作者：Qing Wu (wuqing@shanghaitech.edu.cn)
+- 原项目许可证：仅限非商业研究和教育用途，禁止复制、交换、出售或盈利（见上文 License 节）。
+- 本仓库为个人基于原项目 ZIP 包修改的版本，仅用于个人非商业研究、学习与版本管理，不对外分发。
+
 ## 6. Citation
 
 If you find our work useful in your research, please cite:
